@@ -6,7 +6,7 @@
 
 Bosch Indego uses **OAuth authentication** (Bosch SingleKey ID). A browser extension is required to complete the login flow.
 
-**📥 Download:** [HomeAssistant Indego Authentication Helper](https://example.com/extension) *(replace with actual link)*
+**📥 Download:** [HomeAssistant Indego Authentication Helper](https://github.com/sander1988/Indego/releases/latest/download/browser-extension.zip)
 
 ## Chrome / Edge / Brave / Opera / Vivaldi / Arc / Thorium
 

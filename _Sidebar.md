@@ -1,7 +1,7 @@
 **🌿 Bosch Indego Integration**
 
-![Version](https://img.shields.io/badge/version-6.0.0-6C63FF)
-![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5)
+[![Version](https://img.shields.io/badge/version-6.0.0-6C63FF?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/sander1988/Indego/releases)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/)
 
 ---
 
