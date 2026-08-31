@@ -13,7 +13,7 @@
 - [[Advanced Features|Advanced-Features]]
 - [[Troubleshooting|Troubleshooting]]
 - [[Supported Models|Supported-Models]]
-- [[Credits & Changelog|Credits-and-Changelog]]
+- [[Credits|Credits]]
 
 ---
 

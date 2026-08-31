@@ -8,7 +8,7 @@
 [![Discord](https://img.shields.io/discord/123456789?style=for-the-badge&label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.com/invite/aD33GsP)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=for-the-badge)](https://github.com/sander1988/Indego/blob/develop/LICENSE)
 
-**Repository:** [`sander1988/Indego`](https://github.com/sander1988/Indego) · **Community:** [Discord Server](https://discord.gg/...)
+**Repository:** [`sander1988/Indego`](https://github.com/sander1988/Indego) · **Community:** [Discord Server](https://discord.com/invite/aD33GsP)
 
 ---
 
@@ -24,7 +24,7 @@
 | [[Advanced Features\|Advanced-Features]] | Camera streaming, stuck detection, polling, OAuth, energy dashboard |
 | [[Troubleshooting\|Troubleshooting]] | Debug logging & common issue fixes |
 | [[Supported Models\|Supported-Models]] | Full list of compatible Indego models |
-| [[Credits & Changelog\|Credits-and-Changelog]] | Contributors and v6.0.0 release notes |
+| [[Credits\|Credits]] | Contributors and v6.0.0 release notes |
 
 > 💡 Use the sidebar on the right to jump between pages at any time.
 

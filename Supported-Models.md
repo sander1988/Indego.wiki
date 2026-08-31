@@ -1,6 +1,6 @@
 # 🤖 Supported Models
 
-← Back to [[Troubleshooting]] · Next: [[Credits & Changelog|Credits-and-Changelog]]
+← Back to [[Troubleshooting]] · Next: [[Credits|Credits]]
 
 ---
 
@@ -15,4 +15,4 @@
 
 ---
 
-**Next step:** see who built this in [[Credits & Changelog|Credits-and-Changelog]].
+**Next step:** see who built this in [[Credits|Credits]].
