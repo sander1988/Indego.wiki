@@ -60,4 +60,4 @@
 
 ### 🌿 Happy mowing!
 
-*Documentation last updated for version 6.0.0*
+*Documentation last updated for version 6.1.1*
