@@ -2,7 +2,7 @@
 
 **Full control, real-time monitoring, and smart automation for your Bosch Indego robotic lawn mower — directly inside Home Assistant.**
 
-[![Version](https://img.shields.io/badge/version-6.0.0-6C63FF?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/sander1988/Indego/releases)
+[![Version](https://img.shields.io/github/v/release/sander1988/Indego?style=for-the-badge&logo=github&color=41BDF5)](https://github.com/sander1988/Indego/releases)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2025%2B-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
 [![Discord](https://img.shields.io/discord/123456789?style=for-the-badge&label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.com/invite/aD33GsP)
